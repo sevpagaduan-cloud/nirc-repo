@@ -1,0 +1,597 @@
+# NIRC Sections Metadata
+# Format: section_id, title, parent_title, parent_chapter, amended_by, implementing_rr
+
+- section: 1
+  title: "Title of the Code"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 2
+  title: "Powers and duties of the Bureau of Internal Revenue"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 3
+  title: "Chief Officials of the Bureau of Internal Revenue"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 4
+  title: "Power of the Commissioner to Interpret Tax Laws and to Decide Tax Cases"
+  title_ref: "I"
+  chapter: null
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 2-2024"]
+
+- section: 5
+  title: "Power of the Commissioner to Obtain Information, and to Summon, Examine, and Take Testimony of Persons"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 6
+  title: "Power of the Commissioner to Make Assessments and Prescribe Additional Requirements"
+  title_ref: "I"
+  chapter: null
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 7-2024"]
+
+- section: 7
+  title: "Authority of the Commissioner to Delegate Power"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 8
+  title: "Duty of the Commissioner to Ensure Provision and Distribution of Forms"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 9
+  title: "Internal Revenue Districts"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 10
+  title: "Revenue Regional Director"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 11
+  title: "Duties of Revenue District Officers and Other Internal Revenue Officers"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 12
+  title: "Agents and Deputies for Collection of National Internal Revenue Taxes"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 13
+  title: "Authority of a Revenue Officer"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 14
+  title: "Authority of Officers to Administer Oaths and Take Testimony"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 15
+  title: "Authority of Internal Revenue Officers to Make Arrests and Seizures"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 16
+  title: "Assignment of Internal Revenue Officers Involved in Excise Tax Functions"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 17
+  title: "Assignment of Internal Revenue Officers and Other Employees to Other Duties"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 18
+  title: "Reports of Violation of Laws"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 19
+  title: "Contents of Commissioner's Annual Report"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 20
+  title: "Submission of Report and Pertinent Information by the Commissioner"
+  title_ref: "I"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 21
+  title: "Sources of Revenue"
+  title_ref: "I"
+  chapter: null
+  amended_by: ["RA 11976"]
+  implementing_rr: []
+
+- section: 22
+  title: "Definitions"
+  title_ref: "II"
+  chapter: "I"
+  amended_by: ["RA 10963", "RA 11534"]
+  implementing_rr: []
+
+- section: 23
+  title: "General Principles of Income Taxation in the Philippines"
+  title_ref: "II"
+  chapter: "II"
+  amended_by: []
+  implementing_rr: []
+
+- section: 24
+  title: "Income Tax Rates"
+  title_ref: "II"
+  chapter: "III"
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 8-2024"]
+
+- section: 25
+  title: "Tax on Nonresident Alien Individuals"
+  title_ref: "II"
+  chapter: "III"
+  amended_by: []
+  implementing_rr: []
+
+- section: 26
+  title: "Tax on Domestic Corporations"
+  title_ref: "II"
+  chapter: "IV"
+  amended_by: ["RA 10963", "RA 11534", "RA 12066"]
+  implementing_rr: ["RR 4-2021", "RR 7-2025"]
+
+- section: 27
+  title: "Tax on Resident Foreign Corporations"
+  title_ref: "II"
+  chapter: "IV"
+  amended_by: ["RA 10963", "RA 11534", "RA 12066"]
+  implementing_rr: ["RR 4-2021", "RR 7-2025"]
+
+- section: 28
+  title: "Tax on Nonresident Foreign Corporations"
+  title_ref: "II"
+  chapter: "IV"
+  amended_by: ["RA 10963", "RA 11534", "RA 12066"]
+  implementing_rr: ["RR 4-2021", "RR 7-2025"]
+
+- section: 29
+  title: "Tax on Certain Passive Income"
+  title_ref: "II"
+  chapter: "IV"
+  amended_by: []
+  implementing_rr: []
+
+- section: 30
+  title: "Definition of Taxable Income"
+  title_ref: "II"
+  chapter: "V"
+  amended_by: []
+  implementing_rr: []
+
+- section: 31
+  title: "Gross Income"
+  title_ref: "II"
+  chapter: "V"
+  amended_by: []
+  implementing_rr: []
+
+- section: 32
+  title: "Exclusions from Gross Income"
+  title_ref: "II"
+  chapter: "V"
+  amended_by: ["RA 10963"]
+  implementing_rr: []
+
+- section: 33
+  title: "Gross Income in the Case of Dealers in Securities"
+  title_ref: "II"
+  chapter: "VI"
+  amended_by: []
+  implementing_rr: []
+
+- section: 34
+  title: "Allowable Deductions"
+  title_ref: "II"
+  chapter: "VII"
+  amended_by: ["RA 10963", "RA 11534", "RA 11976"]
+  implementing_rr: ["RR 4-2021", "RR 7-2024"]
+
+- section: 35
+  title: "Net Operating Loss Carry-Over (NOLCO)"
+  title_ref: "II"
+  chapter: "VII"
+  amended_by: ["RA 11494", "RA 11534"]
+  implementing_rr: ["RR 25-2020"]
+
+- section: 36
+  title: "Deductions"
+  title_ref: "II"
+  chapter: "VII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 37
+  title: "Special Allowable Deductions"
+  title_ref: "II"
+  chapter: "VII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 38
+  title: "Premiums on Life Insurance"
+  title_ref: "II"
+  chapter: "VII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 39
+  title: "Capital Gains and Losses"
+  title_ref: "II"
+  chapter: "VII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 40
+  title: "Accounting Periods"
+  title_ref: "II"
+  chapter: "VIII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 41
+  title: "Methods of Accounting"
+  title_ref: "II"
+  chapter: "VIII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 42
+  title: "Installment Basis"
+  title_ref: "II"
+  chapter: "VIII"
+  amended_by: []
+  implementing_rr: []
+
+- section: 43
+  title: "Returns"
+  title_ref: "II"
+  chapter: "IX"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 7-2024"]
+
+- section: 44
+  title: "Payment of Tax"
+  title_ref: "II"
+  chapter: "IX"
+  amended_by: []
+  implementing_rr: []
+
+- section: 51
+  title: "Quarterly Declaration and Quarterly Payment of Income Taxes"
+  title_ref: "II"
+  chapter: "XII"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 7-2024"]
+
+- section: 57
+  title: "Withholding of Tax at Source"
+  title_ref: "II"
+  chapter: "IX"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 2-98", "RR 11-2018", "RR 5-2025"]
+
+- section: 74
+  title: "Returns and Payment of Withheld Tax"
+  title_ref: "II"
+  chapter: "XIII"
+  amended_by: []
+  implementing_rr: ["RR 2-98"]
+
+- section: 79
+  title: "Estate Tax"
+  title_ref: "III"
+  chapter: "I"
+  amended_by: ["RA 11213"]
+  implementing_rr: ["RR 2-2003", "RR 6-2019", "RR 17-2021"]
+
+- section: 84
+  title: "Rates of Estate Tax"
+  title_ref: "III"
+  chapter: "I"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 2-2003"]
+
+- section: 85
+  title: "Gross Estate"
+  title_ref: "III"
+  chapter: "I"
+  amended_by: []
+  implementing_rr: ["RR 2-2003"]
+
+- section: 86
+  title: "Deductions from Gross Estate"
+  title_ref: "III"
+  chapter: "I"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 2-2003"]
+
+- section: 87
+  title: "Exemption of Certain Acquisitions and Transmissions"
+  title_ref: "III"
+  chapter: "I"
+  amended_by: []
+  implementing_rr: ["RR 2-2003"]
+
+- section: 92
+  title: "Rates of Donor's Tax"
+  title_ref: "III"
+  chapter: "II"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 2-2003"]
+
+- section: 100
+  title: "Exempt Gifts"
+  title_ref: "III"
+  chapter: "II"
+  amended_by: []
+  implementing_rr: ["RR 2-2003"]
+
+- section: 104
+  title: "Imposition of VAT"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 16-2005", "RR 3-2024"]
+
+- section: 105
+  title: "Persons Liable"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 10963", "RA 11534", "RA 11976"]
+  implementing_rr: ["RR 16-2005", "RR 3-2024"]
+
+- section: 106
+  title: "VAT on Sale of Goods or Properties"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 10963", "RA 11534", "RA 12066"]
+  implementing_rr: ["RR 16-2005", "RR 21-2021", "RR 3-2024", "RR 9-2025"]
+
+- section: 107
+  title: "VAT on Importation of Goods"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 16-2005"]
+
+- section: 108
+  title: "VAT on Sale of Services and Use or Lease of Properties"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 10963", "RA 11534", "RA 11976", "RA 12023"]
+  implementing_rr: ["RR 16-2005", "RR 21-2021", "RR 3-2024", "RR 3-2025"]
+
+- section: 109
+  title: "Exempt Transactions"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 10963", "RA 11534", "RA 11976"]
+  implementing_rr: ["RR 16-2005", "RR 3-2024"]
+
+- section: 110
+  title: "Zero-Rated Sales"
+  title_ref: "IV"
+  chapter: "I"
+  amended_by: ["RA 11534"]
+  implementing_rr: ["RR 16-2005", "RR 21-2021"]
+
+- section: 111
+  title: "Registration Requirements"
+  title_ref: "IV"
+  chapter: "II"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 7-2024", "RR 15-2024"]
+
+- section: 112
+  title: "Refunds or Tax Credits of Input Tax"
+  title_ref: "IV"
+  chapter: "II"
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 16-2005", "RR 27-2020", "RR 6-2025"]
+
+- section: 113
+  title: "Invoicing and Accounting Requirements"
+  title_ref: "IV"
+  chapter: "II"
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 16-2005", "RR 7-2024", "RR 11-2025"]
+
+- section: 114
+  title: "Filing of Returns and Payment of VAT"
+  title_ref: "IV"
+  chapter: "II"
+  amended_by: ["RA 10963", "RA 11534", "RA 11976"]
+  implementing_rr: ["RR 7-2024", "RR 17-2024"]
+
+- section: 116
+  title: "Tax on Banks and Non-Bank Financial Intermediaries"
+  title_ref: "V"
+  chapter: null
+  amended_by: ["RA 10963"]
+  implementing_rr: []
+
+- section: 117
+  title: "Tax on Life Insurance Premiums"
+  title_ref: "V"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 129
+  title: "Excise Tax on Certain Goods"
+  title_ref: "VI"
+  chapter: "I"
+  amended_by: ["RA 10963"]
+  implementing_rr: []
+
+- section: 141
+  title: "Excise Tax on Tobacco Products"
+  title_ref: "VI"
+  chapter: "IV"
+  amended_by: ["RA 11346"]
+  implementing_rr: ["RR 7-2021"]
+
+- section: 148
+  title: "Excise Tax on Petroleum Products"
+  title_ref: "VI"
+  chapter: "V"
+  amended_by: ["RA 10963", "RA 12066"]
+  implementing_rr: ["RR 3-2026"]
+
+- section: 149
+  title: "Excise Tax on Automobiles"
+  title_ref: "VI"
+  chapter: "VI"
+  amended_by: ["RA 10963", "RA 12214"]
+  implementing_rr: ["RR 25-2003", "RR 5-2018", "RR 18-2025"]
+
+- section: 150
+  title: "Excise Tax on Non-Essential Goods"
+  title_ref: "VI"
+  chapter: "VI"
+  amended_by: []
+  implementing_rr: []
+
+- section: 151
+  title: "Excise Tax on Sweetened Beverages"
+  title_ref: "VI"
+  chapter: "VI"
+  amended_by: ["RA 10963"]
+  implementing_rr: []
+
+- section: 174
+  title: "Documentary Stamp Tax"
+  title_ref: "VII"
+  chapter: null
+  amended_by: ["RA 10963"]
+  implementing_rr: []
+
+- section: 204
+  title: "Authority of the Commissioner to Compromise, Abate, and Refund"
+  title_ref: "VIII"
+  chapter: "I"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 30-2002"]
+
+- section: 229
+  title: "Protesting an Assessment"
+  title_ref: "VIII"
+  chapter: "III"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 7-2024"]
+
+- section: 236
+  title: "Registration Requirements"
+  title_ref: "IX"
+  chapter: "II"
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 7-2024", "RR 15-2024"]
+
+- section: 237
+  title: "Issuance of Receipts or Sales or Commercial Invoices"
+  title_ref: "IX"
+  chapter: "II"
+  amended_by: ["RA 10963", "RA 11976"]
+  implementing_rr: ["RR 7-2024", "RR 11-2025"]
+
+- section: 237-A
+  title: "Electronic Invoices and Electronic Sales Reporting"
+  title_ref: "IX"
+  chapter: "II"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 11-2025"]
+
+- section: 245
+  title: "Rules and Regulations"
+  title_ref: "IX"
+  chapter: "III"
+  amended_by: ["RA 11976"]
+  implementing_rr: ["RR 2-2024"]
+
+- section: 248
+  title: "Civil Penalties"
+  title_ref: "X"
+  chapter: "I"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 21-2018"]
+
+- section: 249
+  title: "Interest"
+  title_ref: "X"
+  chapter: "I"
+  amended_by: ["RA 10963"]
+  implementing_rr: ["RR 21-2018"]
+
+- section: 290
+  title: "Oversight Committee"
+  title_ref: "XII"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 291
+  title: "Repealing Provisions"
+  title_ref: "XIII"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
+
+- section: 292
+  title: "Final Provisions"
+  title_ref: "XIV"
+  chapter: null
+  amended_by: []
+  implementing_rr: []
