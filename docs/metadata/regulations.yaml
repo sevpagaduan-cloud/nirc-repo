@@ -1,0 +1,548 @@
+# BIR Issuances Metadata
+# Format: id, type, number, year, title, date, nirc_sections, amends, supersedes, status
+
+- id: RR-2-98
+  type: RR
+  number: 2
+  year: 1998
+  title: "Withholding Tax Regulations (Expanded Withholding Tax, Final Withholding Tax, Compensation Withholding Tax)"
+  date: "1998-05-17"
+  nirc_sections: ["57", "74", "78"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-13-98
+  type: RR
+  number: 13
+  year: 1998
+  title: "Implementing RA 8424 (Tax Reform Act of 1997)"
+  date: "1998-12-14"
+  nirc_sections: ["*"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-9-2001
+  type: RR
+  number: 9
+  year: 2001
+  title: "Electronic Filing and Payment System (EFPS)"
+  date: "2001-08-16"
+  nirc_sections: ["43", "44", "51", "114"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-14-2002
+  type: RR
+  number: 14
+  year: 2002
+  title: "Expanded Withholding Tax Rules"
+  date: "2002"
+  nirc_sections: ["57"]
+  amends: ["RR-2-98"]
+  supersedes: []
+  status: active
+
+- id: RR-30-2002
+  type: RR
+  number: 30
+  year: 2002
+  title: "Compromise Settlement of Internal Revenue Tax Liabilities"
+  date: "2002-12-26"
+  nirc_sections: ["204"]
+  amends: []
+  supersedes: ["RR-6-2000", "RR-7-2001"]
+  status: active
+
+- id: RR-2-2003
+  type: RR
+  number: 2
+  year: 2003
+  title: "Consolidated Estate Tax and Donor's Tax Regulations"
+  date: "2003-01-17"
+  nirc_sections: ["84", "85", "86", "87", "92", "100", "101", "102", "103"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-25-2003
+  type: RR
+  number: 25
+  year: 2003
+  title: "Excise Tax on Automobiles"
+  date: "2003-09-16"
+  nirc_sections: ["149"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-3-2005
+  type: RR
+  number: 3
+  year: 2005
+  title: "Implementing EO 398: Tax Clearance as Pre-condition for Government Contracts"
+  date: "2005"
+  nirc_sections: ["52", "204"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-16-2005
+  type: RR
+  number: 16
+  year: 2005
+  title: "Consolidated VAT Regulations"
+  date: "2005"
+  nirc_sections: ["104", "105", "106", "107", "108", "109", "110", "112", "113", "114"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-1-2017
+  type: RR
+  number: 1
+  year: 2017
+  title: "Regulations Governing VAT Credit/Refund Applications under Section 112 Prior to RMC 54-2014"
+  date: "2017-01-24"
+  nirc_sections: ["112"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-5-2018
+  type: RR
+  number: 5
+  year: 2018
+  title: "Excise Tax on Automobiles (TRAIN Law Amendments)"
+  date: "2018"
+  nirc_sections: ["149"]
+  amends: ["RR-25-2003"]
+  supersedes: []
+  status: active
+
+- id: RR-11-2018
+  type: RR
+  number: 11
+  year: 2018
+  title: "Top Withholding Agents Rules"
+  date: "2018"
+  nirc_sections: ["57"]
+  amends: ["RR-2-98"]
+  supersedes: []
+  status: active
+
+- id: RR-21-2018
+  type: RR
+  number: 21
+  year: 2018
+  title: "Implementing Section 249 (Interest) as amended by Section 75 of RA 10963 (TRAIN Law)"
+  date: "2018-09-17"
+  nirc_sections: ["249"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-6-2019
+  type: RR
+  number: 6
+  year: 2019
+  title: "Implementing Estate Tax Amnesty under RA 11213 (Tax Amnesty Act)"
+  date: "2019"
+  nirc_sections: ["79", "84", "86"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-7-2019
+  type: RR
+  number: 7
+  year: 2019
+  title: "Amending RR 2-98: Top Withholding Agents (Purchases/Sales ≥ P12M)"
+  date: "2019-06-27"
+  nirc_sections: ["57"]
+  amends: ["RR-2-98"]
+  supersedes: []
+  status: active
+
+- id: RR-21-2020
+  type: RR
+  number: 21
+  year: 2020
+  title: "Voluntary Assessment and Payment Program (VAPP)"
+  date: "2020"
+  nirc_sections: ["6", "204", "248", "249"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-24-2020
+  type: RR
+  number: 24
+  year: 2020
+  title: "Implementing Section 4(uu) of RA 11494 (Bayanihan to Recover as One Act)"
+  date: "2020-09-30"
+  nirc_sections: ["*"]
+  amends: []
+  supersedes: []
+  status: expired
+
+- id: RR-25-2020
+  type: RR
+  number: 25
+  year: 2020
+  title: "Implementing NOLCO under Section 34(D)(3) — 5-year Carryover for 2020-2021 Losses"
+  date: "2020-09-30"
+  nirc_sections: ["34"]
+  amends: []
+  supersedes: []
+  status: expired
+
+- id: RR-27-2020
+  type: RR
+  number: 27
+  year: 2020
+  title: "Suspending Filing and 90-day Processing of VAT Refund Claims under Section 112"
+  date: "2020-10-06"
+  nirc_sections: ["112"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-31-2020
+  type: RR
+  number: 31
+  year: 2020
+  title: "Amending RR 11-2018 (Top Withholding Agents)"
+  date: "2020-12-18"
+  nirc_sections: ["57"]
+  amends: ["RR-11-2018"]
+  supersedes: []
+  status: active
+
+- id: RR-33-2020
+  type: RR
+  number: 33
+  year: 2020
+  title: "Amending RR 21-2020 re: Voluntary Assessment and Payment Program"
+  date: "2020-12-21"
+  nirc_sections: ["6", "204", "248", "249"]
+  amends: ["RR-21-2020"]
+  supersedes: []
+  status: active
+
+- id: RR-4-2021
+  type: RR
+  number: 4
+  year: 2021
+  title: "Implementing VAT and Percentage Tax Provisions under RA 11534 (CREATE Act)"
+  date: "2021"
+  nirc_sections: ["104", "105", "106", "108", "109", "116"]
+  amends: ["RR-16-2005"]
+  supersedes: []
+  status: active
+
+- id: RR-5-2021
+  type: RR
+  number: 5
+  year: 2021
+  title: "Implementing Income Tax Provisions of CREATE Act — Tax-Free Exchanges under Section 40(C)(2)"
+  date: "2021"
+  nirc_sections: ["40"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-7-2021
+  type: RR
+  number: 7
+  year: 2021
+  title: "Implementing Excise Tax on Tobacco Products, Vapor Products, etc. (RA 11346, RA 11467)"
+  date: "2021"
+  nirc_sections: ["141", "142", "143", "144", "145", "146", "147"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-17-2021
+  type: RR
+  number: 17
+  year: 2021
+  title: "Amending RR 6-2019: Implementing Estate Tax Amnesty (RA 1159)"
+  date: "2021"
+  nirc_sections: ["79"]
+  amends: ["RR-6-2019"]
+  supersedes: []
+  status: active
+
+- id: RR-21-2021
+  type: RR
+  number: 21
+  year: 2021
+  title: "Amending RR 16-2005: VAT Zero-Rating Provisions under CREATE Act Sections 294(E) and 295(D)"
+  date: "2021-12-07"
+  nirc_sections: ["106", "108", "110", "294", "295"]
+  amends: ["RR-16-2005"]
+  supersedes: []
+  status: active
+
+- id: RR-14-2022
+  type: RR
+  number: 14
+  year: 2022
+  title: "Implementing RA 11900: Rules on Vaporized Nicotine/Non-Nicotine Products and Novel Tobacco Products"
+  date: "2022"
+  nirc_sections: ["151"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-2-2024
+  type: RR
+  number: 2
+  year: 2024
+  title: "Prescribing Policies/Guidelines for Publication of Revenue Issuances (Section 245(i) NIRC, RA 11976)"
+  date: "2024"
+  nirc_sections: ["245"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-3-2024
+  type: RR
+  number: 3
+  year: 2024
+  title: "Implementing RA 11976 Amendments to Title IV (VAT) and Title V (Percentage Tax)"
+  date: "2024"
+  nirc_sections: ["104", "105", "106", "108", "109", "114", "116"]
+  amends: ["RR-16-2005"]
+  supersedes: []
+  status: active
+
+- id: RR-7-2024
+  type: RR
+  number: 7
+  year: 2024
+  title: "Implementing RA 11976 (EOPT Act) — Invoicing, Bookkeeping, Registration, Filing, Payment"
+  date: "2024"
+  nirc_sections: ["6", "34", "43", "51", "111", "113", "114", "229", "236", "237"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-8-2024
+  type: RR
+  number: 8
+  year: 2024
+  title: "Implementing Section 21(b) as amended by RA 11976: Classification of Taxpayers"
+  date: "2024"
+  nirc_sections: ["21", "24"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-11-2024
+  type: RR
+  number: 11
+  year: 2024
+  title: "Amending Transitory Provisions of RR 7-2024: Extending Deadlines for Invoicing Requirements"
+  date: "2024"
+  nirc_sections: ["113", "237"]
+  amends: ["RR-7-2024"]
+  supersedes: []
+  status: active
+
+- id: RR-15-2024
+  type: RR
+  number: 15
+  year: 2024
+  title: "Mandatory Registration of Persons Engaged in Business (incl. Online)"
+  date: "2024"
+  nirc_sections: ["236"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-17-2024
+  type: RR
+  number: 17
+  year: 2024
+  title: "Prescribing Tax Clearance Prior to Final Settlement of Government Contracts (EO 398)"
+  date: "2024"
+  nirc_sections: ["52", "204"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-1-2025
+  type: RR
+  number: 1
+  year: 2025
+  title: "Amending RR 25-2003: Documentary Requirements for MV Manufacturers/Assemblers/Importers re Hybrid/Electric Vehicles"
+  date: "2025-01-06"
+  nirc_sections: ["149"]
+  amends: ["RR-25-2003"]
+  supersedes: []
+  status: active
+
+- id: RR-2-2025
+  type: RR
+  number: 2
+  year: 2025
+  title: "Implementing Tax Provisions of RA 9267 (Securitization Act of 2004)"
+  date: "2025-01-08"
+  nirc_sections: ["27", "28", "29"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-3-2025
+  type: RR
+  number: 3
+  year: 2025
+  title: "Implementing VAT on Digital Services under RA 12023"
+  date: "2025"
+  nirc_sections: ["108"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-5-2025
+  type: RR
+  number: 5
+  year: 2025
+  title: "Amending RR 2-98: Withholding Tax Rates on Certain Income Payments subject to CWT"
+  date: "2025"
+  nirc_sections: ["57"]
+  amends: ["RR-2-98"]
+  supersedes: []
+  status: active
+
+- id: RR-7-2025
+  type: RR
+  number: 7
+  year: 2025
+  title: "Implementing Income Tax Rates for RBEs under EDR (CREATE MORE)"
+  date: "2025"
+  nirc_sections: ["27", "28", "34"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-9-2025
+  type: RR
+  number: 9
+  year: 2025
+  title: "VAT on Local Sales of RBEs under Section 295(D) (CREATE MORE)"
+  date: "2025"
+  nirc_sections: ["295"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-11-2025
+  type: RR
+  number: 11
+  year: 2025
+  title: "Implementing Sections 237 & 237-A: Electronic Invoices and Electronic Sales Reporting"
+  date: "2025-02-27"
+  nirc_sections: ["237", "237-A"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-12-2025
+  type: RR
+  number: 12
+  year: 2025
+  title: "Amending Sec 5 of RR 3-69: Due Process in Service/Execution of Summary Remedies"
+  date: "2025-03-06"
+  nirc_sections: ["207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218"]
+  amends: ["RR-3-69"]
+  supersedes: []
+  status: active
+
+- id: RR-18-2025
+  type: RR
+  number: 18
+  year: 2025
+  title: "Amending RR 25-2003: Implementing Section 149 as amended by RA 12214"
+  date: "2025"
+  nirc_sections: ["149"]
+  amends: ["RR-25-2003"]
+  supersedes: []
+  status: active
+
+- id: RR-24-2025
+  type: RR
+  number: 24
+  year: 2025
+  title: "Amending RR 2-98: CWT on Top Withholding Agents"
+  date: "2025"
+  nirc_sections: ["57"]
+  amends: ["RR-2-98"]
+  supersedes: []
+  status: active
+
+- id: RR-25-2025
+  type: RR
+  number: 25
+  year: 2025
+  title: "Suspending Bond Requirement under Section 160 for Petroleum Importers/Manufacturers"
+  date: "2025"
+  nirc_sections: ["160"]
+  amends: []
+  supersedes: []
+  status: active
+
+- id: RR-26-2025
+  type: RR
+  number: 26
+  year: 2025
+  title: "Amending RR 11-2025: Extending Compliance Period for Electronic Invoice Issuance"
+  date: "2025"
+  nirc_sections: ["237", "237-A"]
+  amends: ["RR-11-2025"]
+  supersedes: []
+  status: active
+
+- id: RR-27-2025
+  type: RR
+  number: 27
+  year: 2025
+  title: "Amending RR 25-2003: Tax Treatment of Subsequent Sale/Transfer of Tax-Exempt Automobile"
+  date: "2025"
+  nirc_sections: ["149"]
+  amends: ["RR-25-2003"]
+  supersedes: []
+  status: active
+
+- id: RR-1-2026
+  type: RR
+  number: 1
+  year: 2026
+  title: "Amending RR 9-2025: VAT Filing/Payment for RBEs; Optional VAT Registration"
+  date: "2026"
+  nirc_sections: ["295"]
+  amends: ["RR-9-2025"]
+  supersedes: []
+  status: active
+
+- id: RR-3-2026
+  type: RR
+  number: 3
+  year: 2026
+  title: "Implementing EO 114 (2026): Temporary Suspension of Excise Taxes on LPG and Kerosene"
+  date: "2026-04"
+  nirc_sections: ["148"]
+  amends: []
+  supersedes: []
+  status: active
+
+# Notes:
+# - RR-3-69 is still referenced (amended by RR-12-2025)
+# - RR-2-98 is heavily amended but remains the foundational withholding tax regulation
+# - RR-16-2005 is the consolidated VAT regulation, frequently amended
+# - Section references marked "*" mean the regulation has broad application
+# - Status: "active" = currently in force, "expired" = has lapse date, "superseded" = replaced

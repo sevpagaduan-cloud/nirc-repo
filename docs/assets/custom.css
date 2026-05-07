@@ -1,0 +1,55 @@
+/* Custom styles for NIRC Reference */
+
+/* Make tables more readable */
+.md-typeset table:not([class]) {
+    font-size: 0.8rem;
+}
+
+/* Grid cards on homepage */
+.grid.cards {
+    gap: 0.8rem;
+}
+
+/* NIRC section numbers */
+h2 .section-num {
+    color: var(--md-primary-fg-color);
+    font-weight: bold;
+}
+
+/* Code blocks for YAML */
+.md-typeset pre > code {
+    max-height: 600px;
+}
+
+/* Responsive tables */
+.md-typeset table {
+    display: table;
+    width: 100%;
+}
+
+/* Badge-style labels for regulation types */
+.rr-badge {
+    display: inline-block;
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+.rr-badge.rr { background: #e91e63; color: white; }
+.rr-badge.rmc { background: #2196f3; color: white; }
+.rr-badge.rmo { background: #4caf50; color: white; }
+
+/* Highlight active regulations */
+tr:hover {
+    background-color: rgba(0,0,0,0.02);
+}
+
+/* Print-friendly */
+@media print {
+    .md-header, .md-footer, .md-sidebar {
+        display: none;
+    }
+    .md-content {
+        max-width: 100%;
+    }
+}

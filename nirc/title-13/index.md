@@ -1,0 +1,22 @@
+﻿# Title 13 — Repealing Provisions
+
+**Sections:** §291
+
+**[← Back to NIRC Index](../index.md)**
+
+---
+
+*Content extracted from the full NIRC text. See [
+irc-full-text.md](../nirc-full-text.md) for the complete text.*
+
+## Sections
+
+| §291 | Repealing Provisions |
+
+## Related BIR Regulations
+
+*[Regulations implementing this Title — see ../../metadata/cross-references.yaml]*
+
+## Amending Laws
+
+*[Key laws that amended this Title — see ../../README.md]*

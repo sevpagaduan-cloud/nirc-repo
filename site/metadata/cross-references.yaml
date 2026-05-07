@@ -1,0 +1,502 @@
+# Cross-References: BIR Regulations → NIRC Provisions
+# Maps each BIR regulation/issuance to the specific NIRC sections it implements, clarifies, or amends.
+
+cross_references:
+  # ===== TITLE I: Organization and Function of BIR =====
+  - nirc_section: 4
+    title: "Power of the Commissioner to Interpret Tax Laws"
+    issuances:
+      - id: "RR-2-2024"
+        relation: "implements"
+        notes: "Prescribes guidelines for publication of revenue issuances under amended §245"
+
+  - nirc_section: 6
+    title: "Power of the Commissioner to Make Assessments"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act implementing rules on registration, filing, and payment"
+      - id: "RR-21-2020"
+        relation: "implements"
+        notes: "Voluntary Assessment and Payment Program"
+
+  - nirc_section: 21
+    title: "Sources of Revenue"
+    issuances:
+      - id: "RR-8-2024"
+        relation: "implements"
+        notes: "Classification of taxpayers under amended §21(b)"
+
+  # ===== TITLE II: Tax on Income =====
+
+  - nirc_section: 22
+    title: "Definitions"
+    issuances:
+      - id: "RR-2-98"
+        relation: "implements"
+        notes: "Definitions of withholding agents, etc."
+
+  - nirc_section: 24
+    title: "Income Tax Rates"
+    issuances:
+      - id: "RR-8-2024"
+        relation: "implements"
+        notes: "Taxpayer classification affecting rate application"
+
+  - nirc_section: 26
+    title: "Tax on Domestic Corporations"
+    issuances:
+      - id: "RR-4-2021"
+        relation: "implements"
+        notes: "CREATE Act implementing rules — corporate income tax rates"
+      - id: "RR-7-2025"
+        relation: "implements"
+        notes: "CREATE MORE — RBEs under EDR"
+
+  - nirc_section: 27
+    title: "Tax on Resident Foreign Corporations"
+    issuances:
+      - id: "RR-4-2021"
+        relation: "implements"
+        notes: "CREATE Act — RFC rates"
+      - id: "RR-2-2025"
+        relation: "implements"
+        notes: "Securitization Act tax rules"
+      - id: "RR-7-2025"
+        relation: "implements"
+        notes: "CREATE MORE — RFCs under EDR"
+
+  - nirc_section: 28
+    title: "Tax on Nonresident Foreign Corporations"
+    issuances:
+      - id: "RR-4-2021"
+        relation: "implements"
+        notes: "CREATE Act — NRFC rates"
+      - id: "RR-2-2025"
+        relation: "implements"
+        notes: "Securitization Act tax rules"
+      - id: "RR-7-2025"
+        relation: "implements"
+        notes: "CREATE MORE — NRFCs under EDR"
+
+  - nirc_section: 34
+    title: "Allowable Deductions"
+    issuances:
+      - id: "RR-25-2020"
+        relation: "implements"
+        notes: "NOLCO 5-year carryover under §34(D)(3)"
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — deduction rules"
+      - id: "RR-4-2021"
+        relation: "implements"
+        notes: "CREATE Act — NOLCO and deduction rules"
+
+  - nirc_section: 40
+    title: "Accounting Periods and Methods"
+    issuances:
+      - id: "RR-5-2021"
+        relation: "implements"
+        notes: "Tax-free exchanges under §40(C)(2) as amended by CREATE"
+
+  - nirc_section: 43
+    title: "Returns"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — return filing rules"
+      - id: "RR-9-2001"
+        relation: "implements"
+        notes: "Electronic filing rules"
+
+  - nirc_section: 51
+    title: "Quarterly Declaration and Payment"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — quarterly payment rules"
+
+  - nirc_section: 57
+    title: "Withholding of Tax at Source"
+    issuances:
+      - id: "RR-2-98"
+        relation: "implements"
+        notes: "Foundational withholding tax regulations (EWT, FWT, CWT)"
+      - id: "RR-14-2002"
+        relation: "amends"
+        notes: "Expanded withholding tax rules"
+      - id: "RR-11-2018"
+        relation: "implements"
+        notes: "Top Withholding Agents rules"
+      - id: "RR-7-2019"
+        relation: "amends"
+        notes: "TWA thresholds (P12M purchases/sales)"
+      - id: "RR-31-2020"
+        relation: "amends"
+        notes: "Amending TWA rules"
+      - id: "RR-5-2025"
+        relation: "amends"
+        notes: "CWT rate adjustments per CREATE MORE"
+      - id: "RR-24-2025"
+        relation: "amends"
+        notes: "TWA rules per CREATE MORE"
+
+  - nirc_section: 74
+    title: "Returns and Payment of Withheld Tax"
+    issuances:
+      - id: "RR-2-98"
+        relation: "implements"
+        notes: "Withholding tax return filing and payment"
+
+  # ===== TITLE III: Estate and Donor's Taxes =====
+
+  - nirc_section: 79
+    title: "Estate Tax"
+    issuances:
+      - id: "RR-2-2003"
+        relation: "implements"
+        notes: "Consolidated estate tax regulations"
+      - id: "RR-6-2019"
+        relation: "implements"
+        notes: "Estate tax amnesty under RA 11213"
+      - id: "RR-17-2021"
+        relation: "amends"
+        notes: "Amending estate tax amnesty rules"
+
+  - nirc_section: 84
+    title: "Rates of Estate Tax"
+    issuances:
+      - id: "RR-2-2003"
+        relation: "implements"
+        notes: "Estate tax rate provisions"
+
+  - nirc_section: 86
+    title: "Deductions from Gross Estate"
+    issuances:
+      - id: "RR-2-2003"
+        relation: "implements"
+        notes: "Estate tax deduction rules"
+
+  - nirc_section: 92
+    title: "Rates of Donor's Tax"
+    issuances:
+      - id: "RR-2-2003"
+        relation: "implements"
+        notes: "Donor's tax regulations"
+
+  # ===== TITLE IV: Value Added Tax =====
+
+  - nirc_section: 104
+    title: "Imposition of VAT"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "Consolidated VAT regulations — imposition"
+      - id: "RR-4-2021"
+        relation: "amends"
+        notes: "CREATE Act VAT amendments"
+      - id: "RR-3-2024"
+        relation: "amends"
+        notes: "EOPT Act VAT amendments"
+
+  - nirc_section: 105
+    title: "Persons Liable"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT registration and liability"
+      - id: "RR-3-2024"
+        relation: "amends"
+        notes: "EOPT Act — liable persons"
+
+  - nirc_section: 106
+    title: "VAT on Sale of Goods or Properties"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT on goods"
+      - id: "RR-21-2021"
+        relation: "amends"
+        notes: "CREATE Act — VAT zero-rating"
+      - id: "RR-3-2024"
+        relation: "amends"
+        notes: "EOPT Act — goods"
+      - id: "RR-9-2025"
+        relation: "implements"
+        notes: "CREATE MORE — RBE local sales"
+
+  - nirc_section: 107
+    title: "VAT on Importation of Goods"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT on importation"
+
+  - nirc_section: 108
+    title: "VAT on Sale of Services"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT on services"
+      - id: "RR-21-2021"
+        relation: "amends"
+        notes: "CREATE Act — VAT zero-rating on services"
+      - id: "RR-3-2024"
+        relation: "amends"
+        notes: "EOPT Act — services"
+      - id: "RR-3-2025"
+        relation: "implements"
+        notes: "VAT on digital services (RA 12023)"
+
+  - nirc_section: 109
+    title: "Exempt Transactions"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT exemptions"
+      - id: "RR-3-2024"
+        relation: "amends"
+        notes: "EOPT Act — revised exemptions"
+
+  - nirc_section: 110
+    title: "Zero-Rated Sales"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "Zero-rated sales"
+      - id: "RR-21-2021"
+        relation: "amends"
+        notes: "CREATE Act — expanded zero-rating"
+
+  - nirc_section: 111
+    title: "Registration Requirements"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — registration"
+      - id: "RR-15-2024"
+        relation: "implements"
+        notes: "Mandatory registration of online businesses"
+
+  - nirc_section: 112
+    title: "Refunds or Tax Credits of Input Tax"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT refund rules"
+      - id: "RR-1-2017"
+        relation: "implements"
+        notes: "VAT refund applications prior to RMC 54-2014"
+      - id: "RR-27-2020"
+        relation: "implements"
+        notes: "Suspension of 90-day processing"
+      - id: "RR-6-2025"
+        relation: "implements"
+        notes: "VAT refund processing per CREATE MORE"
+
+  - nirc_section: 113
+    title: "Invoicing and Accounting Requirements"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT invoicing rules"
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — invoicing"
+      - id: "RR-11-2024"
+        relation: "amends"
+        notes: "Extended compliance deadlines"
+      - id: "RR-11-2025"
+        relation: "implements"
+        notes: "Electronic invoicing and sales reporting"
+      - id: "RR-26-2025"
+        relation: "amends"
+        notes: "Extended e-invoice compliance"
+
+  - nirc_section: 114
+    title: "Filing of Returns and Payment of VAT"
+    issuances:
+      - id: "RR-16-2005"
+        relation: "implements"
+        notes: "VAT return filing"
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — VAT return filing"
+
+  # ===== TITLE V: Other Percentage Taxes =====
+
+  - nirc_section: 116
+    title: "Tax on Banks and Non-Bank Financial Intermediaries"
+    issuances:
+      - id: "RR-4-2021"
+        relation: "implements"
+        notes: "CREATE Act — percentage tax"
+      - id: "RR-3-2024"
+        relation: "amends"
+        notes: "EOPT Act — percentage tax"
+
+  # ===== TITLE VI: Excise Tax =====
+
+  - nirc_section: 141
+    title: "Excise Tax on Tobacco Products"
+    issuances:
+      - id: "RR-7-2021"
+        relation: "implements"
+        notes: "RA 11346 and RA 11467 — tobacco excise tax"
+
+  - nirc_section: 148
+    title: "Excise Tax on Petroleum Products"
+    issuances:
+      - id: "RR-3-2026"
+        relation: "implements"
+        notes: "EO 114 — temporary suspension of excise on LPG/kerosene"
+
+  - nirc_section: 149
+    title: "Excise Tax on Automobiles"
+    issuances:
+      - id: "RR-25-2003"
+        relation: "implements"
+        notes: "Foundational automobile excise tax regulations"
+      - id: "RR-5-2018"
+        relation: "amends"
+        notes: "TRAIN Law — revised automobile rates"
+      - id: "RR-1-2025"
+        relation: "amends"
+        notes: "Hybrid/electric vehicle exemption docs"
+      - id: "RR-18-2025"
+        relation: "amends"
+        notes: "RA 12214 — removed pick-ups from exempt list"
+      - id: "RR-27-2025"
+        relation: "amends"
+        notes: "Tax treatment of subsequent transfers"
+
+  - nirc_section: 151
+    title: "Excise Tax on Sweetened Beverages"
+    issuances:
+      - id: "RR-14-2022"
+        relation: "implements"
+        notes: "RA 11900 — vapor products and novel tobacco"
+
+  # ===== TITLE VII: Documentary Stamp Tax =====
+
+  - nirc_section: 173
+    title: "Documentary Stamp Tax"
+    issuances:
+      - id: "RR-9-2001"
+        relation: "implements"
+        notes: "EFPS applicable to DST"
+
+  # ===== TITLE VIII: Remedies =====
+
+  - nirc_section: 204
+    title: "Authority to Compromise, Abate, and Refund"
+    issuances:
+      - id: "RR-30-2002"
+        relation: "implements"
+        notes: "Compromise settlement rules"
+      - id: "RR-3-2005"
+        relation: "implements"
+        notes: "Tax clearance for gov't contracts"
+      - id: "RR-21-2020"
+        relation: "implements"
+        notes: "VAPP program"
+      - id: "RR-17-2024"
+        relation: "implements"
+        notes: "Tax clearance before gov't contract settlement"
+
+  - nirc_section: 207
+    title: "Civil Remedies — Distraint and Levy"
+    issuances:
+      - id: "RR-3-69"
+        relation: "implements"
+        notes: "Summary remedies — distraint/levy"
+      - id: "RR-12-2025"
+        relation: "amends"
+        notes: "Due process in service/execution of summary remedies"
+
+  - nirc_section: 229
+    title: "Protesting an Assessment"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — protest procedures"
+
+  # ===== TITLE IX: Compliance Requirements =====
+
+  - nirc_section: 236
+    title: "Registration Requirements"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — registration rules"
+      - id: "RR-15-2024"
+        relation: "implements"
+        notes: "Mandatory registration of business (incl. online)"
+
+  - nirc_section: 237
+    title: "Issuance of Receipts or Sales Invoices"
+    issuances:
+      - id: "RR-7-2024"
+        relation: "implements"
+        notes: "EOPT Act — invoicing"
+      - id: "RR-11-2025"
+        relation: "implements"
+        notes: "Electronic invoices and sales reporting"
+      - id: "RR-26-2025"
+        relation: "amends"
+        notes: "Extended compliance period"
+
+  - nirc_section: 237-A
+    title: "Electronic Invoices and Electronic Sales Reporting"
+    issuances:
+      - id: "RR-11-2025"
+        relation: "implements"
+        notes: "Implementing rules for electronic invoicing"
+      - id: "RR-26-2025"
+        relation: "amends"
+        notes: "Extended compliance period"
+
+  - nirc_section: 245
+    title: "Rules and Regulations"
+    issuances:
+      - id: "RR-2-2024"
+        relation: "implements"
+        notes: "Publication of revenue issuances under §245(i)"
+
+  # ===== TITLE X: Penalties =====
+
+  - nirc_section: 248
+    title: "Civil Penalties"
+    issuances:
+      - id: "RR-21-2018"
+        relation: "implements"
+        notes: "Interest and penalties under TRAIN Law"
+
+  - nirc_section: 249
+    title: "Interest"
+    issuances:
+      - id: "RR-21-2018"
+        relation: "implements"
+        notes: "Interest rates under amended §249"
+
+  # ===== TITLE XII-XIV =====
+
+  - nirc_section: 290
+    title: "Oversight Committee"
+    issuances: []
+
+  - nirc_section: 291
+    title: "Repealing Provisions"
+    issuances: []
+
+  - nirc_section: 292
+    title: "Final Provisions"
+    issuances: []
+
+# ===== REGULATIONS NOT TIED TO SPECIFIC SECTIONS =====
+
+general_issuances:
+  - id: "RR-13-98"
+    title: "Implementing RA 8424 (Tax Reform Act of 1997)"
+    nirc_sections: ["*"]
+    notes: "General implementing regulation for the entire NIRC as enacted in 1997"
